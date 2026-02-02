@@ -46,6 +46,8 @@ Tablas principales:
 - DAX (medidas, calendario, USERELATIONSHIP)
 ---
 👤 **Autor:** Jose Rojas  
+
 📊 **Perfil:** Analista de Datos / Business Intelligence  
+
 
 
