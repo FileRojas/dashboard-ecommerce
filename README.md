@@ -13,7 +13,7 @@ Analizar el desempeño de un Ecommerce durante 2025, enfocándose en:
 ---
 ## 🗄️ Datos
 - Base de datos en **MySQL**
-- Consultas realizadas en **MySQL Workbench** ([ver queries](sql/analisis.sql))
+- Consultas realizadas en **MySQL Workbench** ([ver queries](sql/analisis_exploratorio.sql))
 - Datos simulados con estructura realista de Ecommerce
 Tablas principales:
 - órdenes, items_orden, productos, clientes, sesiones, devoluciones
@@ -33,7 +33,7 @@ Tablas principales:
 - Ventas Netas por mes
 - Margen Bruto % por mes
 - Sesiones y Órdenes Completed por mes
-Todos los indicadores responden a filtros de:
+  Todos los indicadores responden a filtros de:
 - Año
 - Mes
 - Cliente
@@ -47,3 +47,4 @@ Todos los indicadores responden a filtros de:
 ---
 👤 **Autor:** Jose Rojas  
 📊 **Perfil:** Analista de Datos / Business Intelligence  
+
