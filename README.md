@@ -13,7 +13,7 @@ Analizar el desempeño de un Ecommerce durante 2025, enfocándose en:
 ---
 ## 🗄️ Datos
 - Base de datos en **MySQL**
-- Consultas realizadas en **MySQL Workbench** ([ver queries](sql/analisis_exploratorio.sql))
+- Consultas realizadas en **MySQL Workbench** ([ver queries](https://github.com/FileRojas/dashboard-ecommerce/blob/main/SQL/analisis_exploratorio.sql))
 - Datos simulados con estructura realista de Ecommerce
 Tablas principales:
 - órdenes, items_orden, productos, clientes, sesiones, devoluciones
@@ -47,4 +47,5 @@ Tablas principales:
 ---
 👤 **Autor:** Jose Rojas  
 📊 **Perfil:** Analista de Datos / Business Intelligence  
+
 
